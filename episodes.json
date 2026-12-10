@@ -187,5 +187,14 @@
     "seconds": 390,
     "published": "2026-11-27T16:14:45+00:00",
     "guid": "2026-11-27-looptitan-take-away-the-loop-what-s-left.mp3-4687721"
+  },
+  {
+    "title": "Plato's Key: one rotation between minds",
+    "description": "Stanford's Hazy Research shows a single rotation, fit in closed form, lets one LLM use another's internal fact 'keys' as its own: 41% transfer across 20 model pairs (73% of a model's own key), lossless chaining, a shared core of a few hundred dimensions, and rescued 'dark memories'. What it says about the Platonic Representation Hypothesis, and what it doesn't. Made with AI: script by Claude, voices by Gemini.",
+    "file": "2026-12-10-plato-s-key-one-rotation-between-minds.mp3",
+    "bytes": 7671654,
+    "seconds": 639,
+    "published": "2026-12-10T07:40:41+00:00",
+    "guid": "2026-12-10-plato-s-key-one-rotation-between-minds.mp3-7671654"
   }
 ]

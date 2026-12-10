@@ -11,7 +11,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education"/>
-    <lastBuildDate>Fri, 27 Nov 2026 16:14:45 +0000</lastBuildDate>
+    <lastBuildDate>Thu, 10 Dec 2026 07:40:41 +0000</lastBuildDate>
+    <item>
+      <title>Plato&#x27;s Key: one rotation between minds</title>
+      <description>Stanford&#x27;s Hazy Research shows a single rotation, fit in closed form, lets one LLM use another&#x27;s internal fact &#x27;keys&#x27; as its own: 41% transfer across 20 model pairs (73% of a model&#x27;s own key), lossless chaining, a shared core of a few hundred dimensions, and rescued &#x27;dark memories&#x27;. What it says about the Platonic Representation Hypothesis, and what it doesn&#x27;t. Made with AI: script by Claude, voices by Gemini.</description>
+      <enclosure url="https://tengs-fan.github.io/Podcast-Feed/episodes/2026-12-10-plato-s-key-one-rotation-between-minds.mp3" length="7671654" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-10-plato-s-key-one-rotation-between-minds.mp3-7671654</guid>
+      <pubDate>Thu, 10 Dec 2026 07:40:41 +0000</pubDate>
+      <itunes:duration>0:10:39</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>LoopTitan: take away the loop, what&#x27;s left?</title>
       <description>A follow-up to the looped Transformers episode. A new paper (arXiv 2611.34821) takes the best looped mixture-of-experts recipe apart and finds the loop itself adds nothing at equal budgets: the gain is mostly a deeper, narrower shape, plus a learning-rate change in disguise. What that does and does not say about Inkling 2 Mini and GLM-5.4.</description>
