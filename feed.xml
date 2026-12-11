@@ -11,7 +11,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education"/>
-    <lastBuildDate>Thu, 10 Dec 2026 07:40:41 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 11 Dec 2026 21:56:25 +0000</lastBuildDate>
+    <item>
+      <title>Levin&#x27;s Platonic space: are minds built or found?</title>
+      <description>Two-headed worms, swimming clumps of human windpipe cells, and a biologist&#x27;s claim that behavior comes from a realm of pre-existing patterns. The experiments, the critics, and what it means for whether AI training builds intelligence or finds it.</description>
+      <enclosure url="https://tengs-fan.github.io/Podcast-Feed/episodes/2026-12-11-levin-s-platonic-space-are-minds-built-or-found.mp3" length="8297662" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-11-levin-s-platonic-space-are-minds-built-or-found.mp3-8297662</guid>
+      <pubDate>Fri, 11 Dec 2026 21:56:25 +0000</pubDate>
+      <itunes:duration>0:11:31</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Plato&#x27;s Key: one rotation between minds</title>
       <description>Stanford&#x27;s Hazy Research shows a single rotation, fit in closed form, lets one LLM use another&#x27;s internal fact &#x27;keys&#x27; as its own: 41% transfer across 20 model pairs (73% of a model&#x27;s own key), lossless chaining, a shared core of a few hundred dimensions, and rescued &#x27;dark memories&#x27;. What it says about the Platonic Representation Hypothesis, and what it doesn&#x27;t. Made with AI: script by Claude, voices by Gemini.</description>
