@@ -223,5 +223,14 @@
     "seconds": 638,
     "published": "2026-12-16T21:08:40+00:00",
     "guid": "2026-12-16-pretraining-beam-2-0-twice-the-model-for-the-same-compute.mp3-7661306"
+  },
+  {
+    "title": "Same model, 26 times faster: inside OpenAI's Skydive",
+    "description": "OpenAI's Skydive drives a Mac up to 26 times faster with the same GPT-6.1 Terra model. A walk through where an agent's time actually goes, why faster decoding alone can't explain it, and what the speed costs in tokens, review time and safety. Based on a pastagi.com latency teardown and OpenAI's launch post.",
+    "file": "2026-12-16-same-model-26-times-faster-inside-openai-s-skydive.mp3",
+    "bytes": 6552268,
+    "seconds": 545,
+    "published": "2026-12-16T22:08:25+00:00",
+    "guid": "2026-12-16-same-model-26-times-faster-inside-openai-s-skydive.mp3-6552268"
   }
 ]
