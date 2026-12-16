@@ -214,5 +214,14 @@
     "seconds": 632,
     "published": "2026-12-16T02:13:47+00:00",
     "guid": "2026-12-16-jepa-101-six-papers-on-predicting-the-world-in-latent-space.mp3-7585135"
+  },
+  {
+    "title": "Pretraining Beam 2.0: twice the model for the same compute",
+    "description": "How Reflection's 839B mixture-of-experts Beam 2 doubled pretraining compute efficiency with pinned residual streams, the MuonH optimizer and exact expert load balancing, and why a near-perfect scaling-law prediction can still hide contaminated evals.",
+    "file": "2026-12-16-pretraining-beam-2-0-twice-the-model-for-the-same-compute.mp3",
+    "bytes": 7661306,
+    "seconds": 638,
+    "published": "2026-12-16T21:08:40+00:00",
+    "guid": "2026-12-16-pretraining-beam-2-0-twice-the-model-for-the-same-compute.mp3-7661306"
   }
 ]
