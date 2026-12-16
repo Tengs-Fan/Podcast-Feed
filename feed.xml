@@ -11,7 +11,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education"/>
-    <lastBuildDate>Fri, 11 Dec 2026 21:56:25 +0000</lastBuildDate>
+    <lastBuildDate>Wed, 16 Dec 2026 02:13:47 +0000</lastBuildDate>
+    <item>
+      <title>JEPA 101: six papers on predicting the world in latent space</title>
+      <description>Why world models predict embeddings instead of pixels, how this year&#x27;s papers fight representation collapse, and what hierarchies, waypoint graphs and counterfactuals do for long-horizon planning. Script by Claude, voices by Gemini.</description>
+      <enclosure url="https://tengs-fan.github.io/Podcast-Feed/episodes/2026-12-16-jepa-101-six-papers-on-predicting-the-world-in-latent-space.mp3" length="7585135" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-16-jepa-101-six-papers-on-predicting-the-world-in-latent-space.mp3-7585135</guid>
+      <pubDate>Wed, 16 Dec 2026 02:13:47 +0000</pubDate>
+      <itunes:duration>0:10:32</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Levin&#x27;s Platonic space: are minds built or found?</title>
       <description>Two-headed worms, swimming clumps of human windpipe cells, and a biologist&#x27;s claim that behavior comes from a realm of pre-existing patterns. The experiments, the critics, and what it means for whether AI training builds intelligence or finds it.</description>

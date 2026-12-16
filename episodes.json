@@ -205,5 +205,14 @@
     "seconds": 691,
     "published": "2026-12-11T21:56:25+00:00",
     "guid": "2026-12-11-levin-s-platonic-space-are-minds-built-or-found.mp3-8297662"
+  },
+  {
+    "title": "JEPA 101: six papers on predicting the world in latent space",
+    "description": "Why world models predict embeddings instead of pixels, how this year's papers fight representation collapse, and what hierarchies, waypoint graphs and counterfactuals do for long-horizon planning. Script by Claude, voices by Gemini.",
+    "file": "2026-12-16-jepa-101-six-papers-on-predicting-the-world-in-latent-space.mp3",
+    "bytes": 7585135,
+    "seconds": 632,
+    "published": "2026-12-16T02:13:47+00:00",
+    "guid": "2026-12-16-jepa-101-six-papers-on-predicting-the-world-in-latent-space.mp3-7585135"
   }
 ]
