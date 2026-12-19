@@ -241,5 +241,14 @@
     "seconds": 537,
     "published": "2026-12-19T02:54:48+00:00",
     "guid": "2026-12-19-kimi-k3-roofline-finding-the-fastest-training-setup-on-paper.mp3-6455415"
+  },
+  {
+    "title": "Loops, cheap attention, and a 106-day gap: Raschka's December roundup",
+    "description": "A walk through Sebastian Raschka's December 2026 LLM roundup: what looped transformers buy and cost, why open models are dropping full attention, and how the open-weight gap changes with the way you measure it. Script by Claude, voices by Gemini.",
+    "file": "2026-12-19-loops-cheap-attention-and-a-106-day-gap-raschka-s-december-r.mp3",
+    "bytes": 6209976,
+    "seconds": 517,
+    "published": "2026-12-19T15:14:25+00:00",
+    "guid": "2026-12-19-loops-cheap-attention-and-a-106-day-gap-raschka-s-december-r.mp3-6209976"
   }
 ]

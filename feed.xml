@@ -11,7 +11,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education"/>
-    <lastBuildDate>Sat, 19 Dec 2026 02:54:48 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 15:14:25 +0000</lastBuildDate>
+    <item>
+      <title>Loops, cheap attention, and a 106-day gap: Raschka&#x27;s December roundup</title>
+      <description>A walk through Sebastian Raschka&#x27;s December 2026 LLM roundup: what looped transformers buy and cost, why open models are dropping full attention, and how the open-weight gap changes with the way you measure it. Script by Claude, voices by Gemini.</description>
+      <enclosure url="https://tengs-fan.github.io/Podcast-Feed/episodes/2026-12-19-loops-cheap-attention-and-a-106-day-gap-raschka-s-december-r.mp3" length="6209976" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-19-loops-cheap-attention-and-a-106-day-gap-raschka-s-december-r.mp3-6209976</guid>
+      <pubDate>Sat, 19 Dec 2026 15:14:25 +0000</pubDate>
+      <itunes:duration>0:08:37</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Kimi K3 roofline: finding the fastest training setup on paper</title>
       <description>How the TorchTitan team ranked ways to train a 2.8-trillion-parameter model on 512 GPUs before running it: the 302 GB floor, expert and pipeline parallelism, and why half of a 33-second step is logistics.</description>
