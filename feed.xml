@@ -11,7 +11,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education"/>
-    <lastBuildDate>Wed, 16 Dec 2026 22:08:25 +0000</lastBuildDate>
+    <lastBuildDate>Sat, 19 Dec 2026 02:54:48 +0000</lastBuildDate>
+    <item>
+      <title>Kimi K3 roofline: finding the fastest training setup on paper</title>
+      <description>How the TorchTitan team ranked ways to train a 2.8-trillion-parameter model on 512 GPUs before running it: the 302 GB floor, expert and pipeline parallelism, and why half of a 33-second step is logistics.</description>
+      <enclosure url="https://tengs-fan.github.io/Podcast-Feed/episodes/2026-12-19-kimi-k3-roofline-finding-the-fastest-training-setup-on-paper.mp3" length="6455415" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-19-kimi-k3-roofline-finding-the-fastest-training-setup-on-paper.mp3-6455415</guid>
+      <pubDate>Sat, 19 Dec 2026 02:54:48 +0000</pubDate>
+      <itunes:duration>0:08:57</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Same model, 26 times faster: inside OpenAI&#x27;s Skydive</title>
       <description>OpenAI&#x27;s Skydive drives a Mac up to 26 times faster with the same GPT-6.1 Terra model. A walk through where an agent&#x27;s time actually goes, why faster decoding alone can&#x27;t explain it, and what the speed costs in tokens, review time and safety. Based on a pastagi.com latency teardown and OpenAI&#x27;s launch post.</description>

@@ -232,5 +232,14 @@
     "seconds": 545,
     "published": "2026-12-16T22:08:25+00:00",
     "guid": "2026-12-16-same-model-26-times-faster-inside-openai-s-skydive.mp3-6552268"
+  },
+  {
+    "title": "Kimi K3 roofline: finding the fastest training setup on paper",
+    "description": "How the TorchTitan team ranked ways to train a 2.8-trillion-parameter model on 512 GPUs before running it: the 302 GB floor, expert and pipeline parallelism, and why half of a 33-second step is logistics.",
+    "file": "2026-12-19-kimi-k3-roofline-finding-the-fastest-training-setup-on-paper.mp3",
+    "bytes": 6455415,
+    "seconds": 537,
+    "published": "2026-12-19T02:54:48+00:00",
+    "guid": "2026-12-19-kimi-k3-roofline-finding-the-fastest-training-setup-on-paper.mp3-6455415"
   }
 ]
