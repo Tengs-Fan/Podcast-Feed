@@ -250,5 +250,14 @@
     "seconds": 517,
     "published": "2026-12-19T15:14:25+00:00",
     "guid": "2026-12-19-loops-cheap-attention-and-a-106-day-gap-raschka-s-december-r.mp3-6209976"
+  },
+  {
+    "title": "Forget fast, stay quiet: Francis Bach on how SGD really moves",
+    "description": "A walk through Francis Bach's post on asymptotic analyses of SGD: gradient flow plus a shrinking noise cloud, and how learning rate, curvature, averaging, EMA and batch size trade fast forgetting against noise.",
+    "file": "2026-12-20-forget-fast-stay-quiet-francis-bach-on-how-sgd-really-moves.mp3",
+    "bytes": 6510585,
+    "seconds": 542,
+    "published": "2026-12-20T05:05:30+00:00",
+    "guid": "2026-12-20-forget-fast-stay-quiet-francis-bach-on-how-sgd-really-moves.mp3-6510585"
   }
 ]

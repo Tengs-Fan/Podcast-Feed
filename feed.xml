@@ -11,7 +11,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education"/>
-    <lastBuildDate>Sat, 19 Dec 2026 15:14:25 +0000</lastBuildDate>
+    <lastBuildDate>Sun, 20 Dec 2026 05:05:30 +0000</lastBuildDate>
+    <item>
+      <title>Forget fast, stay quiet: Francis Bach on how SGD really moves</title>
+      <description>A walk through Francis Bach&#x27;s post on asymptotic analyses of SGD: gradient flow plus a shrinking noise cloud, and how learning rate, curvature, averaging, EMA and batch size trade fast forgetting against noise.</description>
+      <enclosure url="https://tengs-fan.github.io/Podcast-Feed/episodes/2026-12-20-forget-fast-stay-quiet-francis-bach-on-how-sgd-really-moves.mp3" length="6510585" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-20-forget-fast-stay-quiet-francis-bach-on-how-sgd-really-moves.mp3-6510585</guid>
+      <pubDate>Sun, 20 Dec 2026 05:05:30 +0000</pubDate>
+      <itunes:duration>0:09:02</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Loops, cheap attention, and a 106-day gap: Raschka&#x27;s December roundup</title>
       <description>A walk through Sebastian Raschka&#x27;s December 2026 LLM roundup: what looped transformers buy and cost, why open models are dropping full attention, and how the open-weight gap changes with the way you measure it. Script by Claude, voices by Gemini.</description>
