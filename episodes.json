@@ -259,5 +259,14 @@
     "seconds": 542,
     "published": "2026-12-20T05:05:30+00:00",
     "guid": "2026-12-20-forget-fast-stay-quiet-francis-bach-on-how-sgd-really-moves.mp3-6510585"
+  },
+  {
+    "title": "Train the first step, win everywhere: scaling diffusion RL",
+    "description": "A deep dive into an NUS and Kling AI report on reinforcement learning for diffusion models: why the noisiest steps deserve the training, the hidden self-reflow force that collapses forward RL, and why a 0.51 reward center kills a run.",
+    "file": "2026-12-21-train-the-first-step-win-everywhere-scaling-diffusion-rl.mp3",
+    "bytes": 8903608,
+    "seconds": 741,
+    "published": "2026-12-21T01:01:00+00:00",
+    "guid": "2026-12-21-train-the-first-step-win-everywhere-scaling-diffusion-rl.mp3-8903608"
   }
 ]

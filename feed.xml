@@ -11,7 +11,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education"/>
-    <lastBuildDate>Sun, 20 Dec 2026 05:05:30 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 21 Dec 2026 01:01:00 +0000</lastBuildDate>
+    <item>
+      <title>Train the first step, win everywhere: scaling diffusion RL</title>
+      <description>A deep dive into an NUS and Kling AI report on reinforcement learning for diffusion models: why the noisiest steps deserve the training, the hidden self-reflow force that collapses forward RL, and why a 0.51 reward center kills a run.</description>
+      <enclosure url="https://tengs-fan.github.io/Podcast-Feed/episodes/2026-12-21-train-the-first-step-win-everywhere-scaling-diffusion-rl.mp3" length="8903608" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-21-train-the-first-step-win-everywhere-scaling-diffusion-rl.mp3-8903608</guid>
+      <pubDate>Mon, 21 Dec 2026 01:01:00 +0000</pubDate>
+      <itunes:duration>0:12:21</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Forget fast, stay quiet: Francis Bach on how SGD really moves</title>
       <description>A walk through Francis Bach&#x27;s post on asymptotic analyses of SGD: gradient flow plus a shrinking noise cloud, and how learning rate, curvature, averaging, EMA and batch size trade fast forgetting against noise.</description>
