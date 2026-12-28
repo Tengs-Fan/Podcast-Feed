@@ -11,7 +11,16 @@
     <itunes:explicit>false</itunes:explicit>
     <itunes:block>yes</itunes:block>
     <itunes:category text="Education"/>
-    <lastBuildDate>Mon, 21 Dec 2026 01:01:00 +0000</lastBuildDate>
+    <lastBuildDate>Mon, 28 Dec 2026 20:06:43 +0000</lastBuildDate>
+    <item>
+      <title>Synthetic arithmetic cohomology: geometry on a surface nobody has built</title>
+      <description>OpenAI&#x27;s four-paper series from December 25, 2026, explained from the ground up: why the integers want to be a curve, how to compute on a missing surface, a Riemann-Roch formula where the zeros of zeta measure the obstruction, and how two readings of one volume lead to the Birch and Swinnerton-Dyer formula. Made with AI: script by Claude, voices by the open-source Kokoro model.</description>
+      <enclosure url="https://tengs-fan.github.io/Podcast-Feed/episodes/2026-12-28-synthetic-arithmetic-cohomology-geometry-on-a-surface-nobody.mp3" length="9058412" type="audio/mpeg"/>
+      <guid isPermaLink="false">2026-12-28-synthetic-arithmetic-cohomology-geometry-on-a-surface-nobody.mp3-9058412</guid>
+      <pubDate>Mon, 28 Dec 2026 20:06:43 +0000</pubDate>
+      <itunes:duration>0:12:34</itunes:duration>
+      <itunes:explicit>false</itunes:explicit>
+    </item>
     <item>
       <title>Train the first step, win everywhere: scaling diffusion RL</title>
       <description>A deep dive into an NUS and Kling AI report on reinforcement learning for diffusion models: why the noisiest steps deserve the training, the hidden self-reflow force that collapses forward RL, and why a 0.51 reward center kills a run.</description>

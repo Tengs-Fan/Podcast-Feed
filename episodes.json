@@ -268,5 +268,14 @@
     "seconds": 741,
     "published": "2026-12-21T01:01:00+00:00",
     "guid": "2026-12-21-train-the-first-step-win-everywhere-scaling-diffusion-rl.mp3-8903608"
+  },
+  {
+    "title": "Synthetic arithmetic cohomology: geometry on a surface nobody has built",
+    "description": "OpenAI's four-paper series from December 25, 2026, explained from the ground up: why the integers want to be a curve, how to compute on a missing surface, a Riemann-Roch formula where the zeros of zeta measure the obstruction, and how two readings of one volume lead to the Birch and Swinnerton-Dyer formula. Made with AI: script by Claude, voices by the open-source Kokoro model.",
+    "file": "2026-12-28-synthetic-arithmetic-cohomology-geometry-on-a-surface-nobody.mp3",
+    "bytes": 9058412,
+    "seconds": 754,
+    "published": "2026-12-28T20:06:43+00:00",
+    "guid": "2026-12-28-synthetic-arithmetic-cohomology-geometry-on-a-surface-nobody.mp3-9058412"
   }
 ]
